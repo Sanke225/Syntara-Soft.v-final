@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.bg-backgroung {
+    background-color: black;
+    width: 100%;
+    height: 80vh;
+}
+
+.gradient-hero {
+    background: linear-gradient(to right, #5d09a8, #0816e0);
+    -webkit-background-clip: text; /* Pour navigateurs basés sur WebKit */
+    background-clip: text;
+    color: transparent; /* Rend le texte transparent pour voir l'arrière-plan */
+    display: inline-block;
+    color: transparent;
+}
+
+.gradient-contraire {
+    background: linear-gradient(to right, #0816e0, #5d09a8);
+    -webkit-background-clip: text; /* Pour navigateurs basés sur WebKit */
+    background-clip: text;
+    color: transparent; /* Rend le texte transparent pour voir l'arrière-plan */
+    display: inline-block;
+    color: transparent;
+}

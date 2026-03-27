@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Syntara Soft - Plateforme de création de sites internet et applications mobiles pour les entreprises sans présence digitale" />
+  <meta name="keywords"
+    content="création site web, développement APK, plateforme digitale, entreprises, présence en ligne" />
+  <meta name="author" content="Sankara Issa" />
+  <meta property="og:title" content="Syntara Soft - Solutions Digitales" />
+  <meta property="og:description"
+    content="Créez votre site internet et application mobile professionnels sans expertise technique" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Syntara Soft - Création de Sites Web et Applications Mobiles</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+  <!-- Barre de navigation -->
+  <nav id="navbar" class="navbar px-5 lg:px-50 bg-neutral-900 shadow-md sticky top-0 z-50">
+    <div class="navbar-start">
+      <!-- Logo -->
+      <a href="#" class="text-xl text-white font-bold normal-case">
+        Syntara <span class="gradient-hero ml-1">Soft.</span>
+      </a>
+    </div>
+
+    <!-- Liens desktop -->
+    <div class="navbar-center hidden md:flex">
+      <ul class="menu menu-horizontal px-1 gap-2">
+        <li>
+          <a href="#services" class="text-gray-400 text-sm hover:text-white transition-all duration-500">Services</a>
+        </li>
+        <li>
+          <a href="#portfolio" class="text-gray-400 text-sm hover:text-white transition-all duration-500">Portfolio</a>
+        </li>
+        <li>
+          <a href="#apropos" class="text-gray-400 text-sm hover:text-white transition-all duration-500">À propos</a>
+        </li>
+        <li>
+          <a href="#faq" class="text-gray-400 text-sm hover:text-white transition-all duration-500">FAQ</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="navbar-end gap-2">
+      <!-- Bouton CTA desktop -->
+      <a href="#contact"
+        class="btn bg-[#0816e0] text-white rounded-full text-sm hidden md:inline-flex hover:bg-violet-600 transition-all duration-500">
+        Parlons de votre projet
+      </a>
+
+      <!-- Burger menu (mobile) avec dropdown DaisyUI -->
+      <div class="dropdown dropdown-end md:hidden">
+        <button tabindex="0" role="button" class="btn btn-ghost text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </button>
+        <!-- Menu mobile dropdown -->
+        <ul tabindex="0"
+          class="menu menu-sm dropdown-content mt-3 z-1 p-2 shadow-lg bg-base-200 rounded-box w-52 gap-1">
+          <li>
+            <a href="#services" class="text-dark hover:text-base-content">Services</a>
+          </li>
+          <li>
+            <a href="#portfolio" class="text-dark hover:text-base-content">Portfolio</a>
+          </li>
+          <li>
+            <a href="#apropos" class="text-dark hover:text-base-content">À propos</a>
+          </li>
+          <li>
+            <a href="#faq" class="text-dark hover:text-base-content">FAQ</a>
+          </li>
+          <li class="mt-1">
+            <a href="#contact" class="btn bg-[#0816e0] text-white btn-sm rounded-full justify-center">Prendre RDV</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <hr class="text-gray-400" />
+
+
+  <!--Section hero-->
+  <section class="bg-backgroung flex flex-col justify-center items-center text-center gap-5 px-5 lg:gap-10">
+    <p class="text-[#0816e0] text-sm border rounded-2xl p-1">
+      BASÉ À ABIDJAN • DISPONIBLE
+    </p>
+    <h1 class="text-white text-4xl lg:text-6xl gradient-hero font-bold">
+      Des Sites Moderne Pour Faire <br />
+      <span class="text-white">Grandir Votre Business.</span>
+    </h1>
+    <p class="text-gray-500 text-xl lg:text-2xl">
+      Transformez votre présence en ligne avec un desgn premium, <br />
+      une livraison rapide et un tarif adapté aux entreprise locales.
+    </p>
+    <div class="flex gap-5">
+      <a href="#"
+        class="btn bg-[#0816e0] text-white rounded-full text-sm hidden md:inline-flex hover:bg-violet-600 transition-all duration-500">Voir
+        nos realisations</a>
+      <a href="#" class="btn btn-soft rounded-full text-sm hidden md:inline-flex"><i
+          class="bi bi-whatsapp text-[#0816e0]"></i>
+        <p class="text-[#0816e0]">WhatsApp</p>
+      </a>
+    </div>
+  </section>
+
+
+  <!--Mes projets réalisés-->
+  <section class="px-5 lg:px-50 bg-black">
+    <h2 class=" text-2xl lg:text-3xl text-white font-bold">Projets Sélectionnés</h2>
+    <div class="lg:flex  lg:justify-between pt-3">
+      <p class="text-xl text-center text-gray-500">
+        Une vitrine de nos derniers travaux à Abidjan
+      </p>
+      <div class="flex gap-5 text-white py-3">
+        <a href="#" class="border p-1 rounded-full">Tous</a>
+        <a href="#" class="border p-1 rounded-full">Gastronomie</a>
+        <a href="#" class="border p-1 rounded-full">Santé</a>
+        <a href="#" class="border p-1 rounded-full">Shopping</a>
+      </div>
+    </div>
+    <div class="grid lg:grid-cols-2 md:grid-cols-2 justify-center items-center gap-5 lg:py-10">
+      <div class=" flex flex-col justify-center">
+        <img src="/Image/projet1.jpg" class="border border-gray-800 rounded lg:w-150 lg:h-100" alt="">
+        <div class="py-5">
+          <h3 class="text-white text-xl lg:text-2xl">Le Grand Buffet</h3>
+          <P class="text-gray-500">Design UI/UX & Réservation</P>
+        </div>
+      </div>
+
+      <div>
+        <img src="/Image/projet2.jpg" class="border border-gray-800 rounded lg:w-150 lg:h-100" alt="">
+        <div class="py-5">
+          <h3 class="text-white text-xl lg:text-2xl">Clinique Médicale pro</h3>
+          <P class="text-gray-500">Optimisation Mobile & Prise de RDV</P>
+        </div>
+      </div>
+
+      <div>
+        <img src="/Image/projet3.jpg" class="border border-gray-800 rounded lg:w-150 lg:h-100" alt="">
+        <div class="pt-5">
+          <h3 class="text-white text-xl lg:text-2xl">Immo Prestige</h3>
+          <P class="text-gray-500">Site vitrine & Gestion immobilière</P>
+        </div>
+      </div>
+
+      <div class="pb-15 lg:pb-0">
+        <img src="/Image/projet4.jpg" class="border border-gray-800 rounded lg:w-150 lg:h-100" alt="">
+        <div class="pt-5">
+          <h3 class="text-white text-xl lg:text-2xl">Boutique Élégance</h3>
+          <P class="text-gray-500">Design UI/UX & Réservation</P>
+        </div>
+      </div>
+  </section>
+
+  <!--Nos Services-->
+  <section class="bg-neutral-900 px-5 lg:px-50 py-12">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl md:text-3xl lg:text-3xl text-white font-bold">Nos Services</h2>
+        <p class="text-gray-400 text-sm md:text-base mt-4 max-w-2xl mx-auto"> Tout ce qu'il faut pour transformer votre
+          présence digitale </p>
+      </div>
+
+      <!-- Carte rangé 1 -->
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Carte 1 -->
+        <div class="flex flex-col gap-4">
+          <i class="bi bi-display text-2xl bg-violet-300 p-3 w-fit rounded text-violet-900"></i>
+          <h3 class="text-lg font-semibold text-white">
+            Création De Site Web
+          </h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Des sites vitrines et e-commerce performants, conçus pour convertir
+            vos visiteurs en clients.
+          </p>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="flex flex-col gap-4">
+          <i class="bi bi-palette text-2xl bg-blue-300 p-3 w-fit rounded text-blue-900"></i>
+          <h3 class="text-lg font-semibold text-white">
+            Design UI/UX
+          </h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Modernisez votre image avec un design premium qui inspire confiance
+            et professionnalisme.
+          </p>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="flex flex-col gap-4">
+          <i class="bi bi-phone text-2xl bg-red-300 p-3 w-fit rounded text-red-900"></i>
+          <h3 class="text-lg font-semibold text-white">
+            Optimisation Mobile
+          </h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            90% du trafic en Côte d'Ivoire est mobile. Nous garantissons une
+            expérience fluide sur tous les smartphones.
+          </p>
+        </div>
+
+        <!-- Carte 4 -->
+        <div class="flex flex-col gap-4">
+          <i class="bi bi-speedometer2 text-2xl bg-yellow-300 p-3 w-fit rounded text-yellow-900"></i>
+          <h3 class="text-lg font-semibold text-white">
+            Vitesse & SEO
+          </h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Un site rapide est mieux classé sur Google. Nous optimisons chaque
+            milliseconde pour votre visibilité.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Carte rangé 2 -->
+      <div id="content" class="hidden">
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 pt-5">
+
+          <!-- Carte 1 -->
+          <div class="flex flex-col gap-4">
+            <i class="bi bi-display text-2xl bg-violet-900 p-3 w-fit rounded text-white"></i>
+            <h3 class="text-lg font-semibold text-white">
+              Création De Site Web
+            </h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Des sites vitrines et e-commerce performants, conçus pour convertir
+              vos visiteurs en clients.
+            </p>
+          </div>
+
+          <!-- Carte 2 -->
+          <div class="flex flex-col gap-4">
+            <i class="bi bi-palette text-2xl bg-blue-900 p-3 w-fit rounded text-white"></i>
+            <h3 class="text-lg font-semibold text-white">
+              Design UI/UX
+            </h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Modernisez votre image avec un design premium qui inspire confiance
+              et professionnalisme.
+            </p>
+          </div>
+
+          <!-- Carte 3 -->
+          <div class="flex flex-col gap-4">
+            <i class="bi bi-phone text-2xl bg-red-900 p-3 w-fit rounded text-white"></i>
+            <h3 class="text-lg font-semibold text-white">
+              Optimisation Mobile
+            </h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              90% du trafic en Côte d'Ivoire est mobile. Nous garantissons une
+              expérience fluide sur tous les smartphones.
+            </p>
+          </div>
+
+          <!-- Carte 4 -->
+          <div class="flex flex-col gap-4">
+            <i class="bi bi-speedometer2 text-2xl bg-yellow-900 p-3 w-fit rounded text-white"></i>
+            <h3 class="text-lg font-semibold text-white">
+              Vitesse & SEO
+            </h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Un site rapide est mieux classé sur Google. Nous optimisons chaque
+              milliseconde pour votre visibilité.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!--Button-->
+      <div onclick="toggleContent()" class="flex justify-center pt-5">
+        <button id="toggleBtn" class="btn text-white bg-[#0816e0] rounded-full">
+          VOIR TOUS LES SERVICES <i class="bi bi-arrow-down-square text-2xl"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!--Avis clientel-->
+  <section class="py-10 lg:py-20 bg-black">
+    <div class="text-center text-white pb-10">
+      <h2 class="text-2xl lg:text-3xl font-bold">Ce Que Disent Nos Clients</h2>
+      <p class="text-gray-500 text-sm">La satisfaction de nos client est notre priorité</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 lg:px-75 gap-5">
+      <div class="text-white flex flex-col gap-5 bg-neutral-900 rounded-2xl border border-gray-600 px-4 py-4">
+        <div>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+        </div>
+        <div>
+          <p>"Syntara a transformé notre image en ligne. Depuis le nouveau site, nos réservations ont doublé en 3 mois."
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xl lg:text-2xl">Sankara Cheick I.</h4>
+          <p class="text-gray-500">Gérant. Resstaurant Sanke Full</p>
+        </div>
+      </div>
+
+      <div class="text-white flex flex-col gap-5  bg-neutral-900 rounded-2xl pt-5 border border-gray-600 p-3">
+        <div>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+        </div>
+        <div>
+          <p>"Syntara a transformé notre image en ligne. Depuis le nouveau site, nos réservations ont doublé en 3 mois."
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xl lg:text-2xl">Dr Mohamed Koné M.</h4>
+          <p class="text-gray-500">DG de la clinique APCDT Yaou</p>
+        </div>
+      </div>
+
+      <div class="text-white flex flex-col gap-5  bg-neutral-900 rounded-2xl pt-5 border border-gray-600 p-3">
+        <div>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+          <i class="bi bi-star-fill gradient-hero"></i>
+        </div>
+        <div>
+          <p>"Syntara a transformé notre image en ligne. Depuis le nouveau site, nos réservations ont doublé en 3 mois."
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xl font-bold">M. Chakour Delan S.</h4>
+          <p class="text-gray-500">DG a Scoderep</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--A propos-->
+  <section class="bg-neutral-900 px-5 lg:px-50 py-12">
+    <h3 class="text-[#0816e0] font-bold pb-5">À PROPOS</h3>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-10">
+      <div>
+        <h2 class="text-2xl font-bold lg:text-3xl text-white">Nous aidons les entreprises locales à se <span
+            class="gradient-hero underline">digitaliser.</span></h2>
+        <p class="text-gray-500 py-5">Syntara est née d'un constat simple : les entreprises d'Abidjan mérient une
+          présence en ligne aussi professionnelle que les grande marques. Nous combinons désign premium, rapidité de
+          livraison et tarifs accessibles pour moderniser l'image de votre business.</p>
+      </div>
+
+      <div class="flex flex-col gap-5">
+        <div class="flex gap-5">
+          <div>
+            <i class="bi bi-rainbow text-[#0816e0] text-4xl"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white">Orienté résultats</h4>
+            <p class="text-gray-500 text-sm">Chaque pixel est conçu pour convertir votre visiteurs en clients.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5">
+          <div>
+            <i class="bi bi-rocket-takeoff text-[#0816e0] text-4xl"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white">Livraison rapide</h4>
+            <p class="text-gray-500 text-sm">Votre site est prêt en 1 à 3 semaines, sans compromis sur la qualité.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5">
+          <div>
+            <i class="bi bi-heart text-[#0816e0] text-4xl"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white">Support dédié</h4>
+            <p class="text-gray-500 text-sm">Un accompagbement personnalisé de A à Z, même après livraison.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--Section Methode-->
+  <section class="bg-black px-5 lg:px-50 py-12">
+    <p class="text-[#0816e0] text-center text-sm font-bold pb-5">NOTRE MÉTHODE</p>
+    <H2 class="font-bold text-center text-2xl lg:text-3xl text-white">Un Processus Simple Et Efficace</H2>
+
+    <div class="grid grid-cols-1 lg:grid-cols-4 pt-5 lg:pt-10 gap-5">
+      <div class="flex flex-col gap-2">
+        <div class="flex justify-between">
+          <p class="text-4xl text-[#0816e0]">01</p>
+          <p class="text-gray-600 hidden lg:block">.............................</p>
+        </div>
+        <h3 class="font-bold text-white">Analyse</h3>
+        <p class="text-gray-500 text-sm">Nous étudions votre marché, vos concurents et vos objectifs.</p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <div class="flex justify-between">
+          <p class="text-4xl text-[#0816e0]">02</p>
+          <p class="text-gray-600 hidden lg:block">.............................</p>
+        </div>
+        <h3 class="font-bold text-white">Desing</h3>
+        <p class="text-gray-500 text-sm">Création de maquettes modernes et validées avec vous.</p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <div class="flex justify-between">
+          <p class="text-4xl text-[#0816e0]">03</p>
+          <p class="text-gray-600 hidden lg:block">.............................</p>
+        </div>
+        <h3 class="font-bold text-white">Développement</h3>
+        <p class="text-gray-500 text-sm">Intégration responsive, rapide et optimisée SEO.</p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <p class="text-4xl text-[#0816e0]">04</p>
+        <h3 class="font-bold text-white">Livraison</h3>
+        <p class="text-gray-500 text-sm">Mise en ligne, formation et support continu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--FAQ-->
+  <section class="bg-neutral-900 px-5 lg:px-50 py-12">
+    <H2 class="font-bold text-center text-2xl lg:text-3xl text-white pb-3">Questions Fréquentes</H2>
+    <p class="text-sm text-center text-gray-500">Tout ce que vous devez savoir avant de démarrer.</p>
+
+    <div class="flex flex-col gap-5 pt-5 lg:pt-10 justify-content-center items-center">
+      <div tabindex="0" class="collapse collapse-arrow bg-neutral-800 border-gray-500 border lg:w-150">
+        <div class="collapse-title font-semibold text-white">Combien coûte un site web ?</div>
+        <div class="collapse-content text-sm text-gray-500">
+          Nos tarifs commencent à partir de 150 000 FCFA pour un site vitrine. Le prix varie selon la complexité et les
+          fonctionnalités souhaitées. Contactez-nous pour un devis personnalisé.
+        </div>
+      </div>
+
+      <div tabindex="0" class="collapse collapse-arrow bg-neutral-800 border-gray-500 border lg:w-150">
+        <div class="collapse-title font-semibold text-white">En combien de temps mon site sera-t-il prêt ?</div>
+        <div class="collapse-content text-sm text-gray-500">
+          Un site vitrine est livré en 1 à 2 semaines. Pour un projet plus complexe (e-commerce, fonctionnalités sur
+          mesure), comptez 3 à 4 semaines.
+        </div>
+      </div>
+
+      <div tabindex="0" class="collapse collapse-arrow bg-neutral-800 border-gray-500 border lg:w-150">
+        <div class="collapse-title font-semibold text-white">Est-ce que le site sera adapté au mobile ?</div>
+        <div class="collapse-content text-sm text-gray-500">
+          Absolument. Tous nos sites sont conçus en mobile-first et testés sur les appareils les plus utilisés en Côte
+          d'Ivoire.
+        </div>
+      </div>
+
+      <div tabindex="0" class="collapse collapse-arrow bg-neutral-800 border-gray-500 border lg:w-150">
+        <div class="collapse-title font-semibold text-white">Puis-je modifier mon site après la livraison ?</div>
+        <div class="collapse-content text-sm text-gray-500">
+          Oui. Nous vous formons à l'utilisation de votre site et restons disponibles pour les modifications futures via
+          notre offre de maintenance.
+        </div>
+      </div>
+
+      <div tabindex="0" class="collapse collapse-arrow bg-neutral-800 border-gray-500 border lg:w-150">
+        <div class="collapse-title font-semibold text-white">Proposez-vous l'hébergement ?</div>
+        <div class="collapse-content text-sm text-gray-500">
+          Oui, nous proposons des solutions d'hébergement rapide et sécurisé avec nom de domaine inclus dans nos packs
+          premium.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Contact-->
+  <section class="bg-black px-5 lg:px-50 py-12">
+    <div class="bg-neutral-900 max-w-2xl mx-auto p-6 rounded-lg">
+      <h2 class="font-bold text-2xl lg:text-3xl text-white text-center pb-5">Prêt à moderniser votre image ?</h2>
+      <p class="text-gray-500 text-center">Laissez-nous vos coordonnées, nous vous rappelons sous 24h pour discuter de
+        votre projet.</p>
+      <form class="border items-center ">
+
+        <div class="flex justify-center gap-5">
+          <div class="form-control mb-4 w-75">
+            <label class="label">
+            <span class="label-text">Nom</span>
+            </label>
+            <input type="text" placeholder="Nom complet" class="input input-bordered w-full bg-transparent border-gray-500 text-white" />
+          </div>
+
+          <div class="form-control mb-4 w-75">
+            <label class="label">
+            <span class="label-text">Nom</span>
+            </label>
+            <input type="text" placeholder="Nom de l'entreprise" class="input input-bordered w-full bg-transparent border-gray-500 text-white" />
+          </div>
+        </div>
+          <div class="form-control mb-4">
+            <label class="label">
+            <span class="label-text">Email</span>
+            </label>
+            <input type="email" placeholder="votre@email.com" class="input input-bordered w-full bg-transparent border-gray-500 text-white" />
+          </div>
+
+          <div class="form-control mb-4">
+            <label class="label">
+            <span class="label-text">Message</span>
+            </label>
+            <textarea class="textarea textarea-bordered w-full bg-transparent border-gray-500 text-white" placeholder="Votre message..."></textarea>
+          </div>
+
+            <button class="btn text-white bg-[#0816e0] w-full">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+<hr class="text-gray-500">
+
+  <!--Footer-->
+  <section class="bg-black px-5 lg:px-50 py-12">
+    
+    <div class="grid grid-cols-1 lggrid-cols-3">
+      <div class="flex justify-between">
+        <div>
+        <a href="#" class="text-xl text-white font-bold normal-case">
+          Syntara <span class="gradient-hero ml-1">Soft.</span>
+        </a>
+      </div>
+      <div>
+        <p class="text-gray-500 underline">© 2026 Syntara Agency. Abidjan, Côte d'Ivoire.</p>
+      </div>
+      <div class="flex gap-3">
+        <a href="#" class="text-white font-bold"><i class="bi bi-bookmark"></i> Linkedin</a>
+        <a href="#" class="text-white font-bold"><i class="bi bi-facebook"></i> Facebook</a>
+        <a href="#" class="text-white font-bold"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="/main.js"></script>
+</body>
+
+</html>
